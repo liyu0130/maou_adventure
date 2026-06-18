@@ -1,0 +1,32 @@
+{
+    "currentScene": "ruins",
+    "npcAffinities": {
+        "沃尔夫": 10,
+        "沉默精灵": 10,
+        "泽诺斯": 0,
+        "莉莉丝": 60,
+        "赛琳": 15,
+        "边境佣兵": -20
+    },
+    "player": {
+        "accessory": "",
+        "agility": 12,
+        "armor": "",
+        "exp": 0,
+        "gold": 0,
+        "hp": 150,
+        "inventory": [],
+        "level": 1,
+        "magic": 16,
+        "maxHp": 150,
+        "maxMp": 60,
+        "mp": 60,
+        "name": "liyu",
+        "pathId": "destruction",
+        "strength": 26,
+        "weapon": ""
+    },
+    "plotFlags": [],
+    "triggeredPlots": [],
+    "worldState": "neutral"
+}
